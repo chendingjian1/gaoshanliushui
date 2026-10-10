@@ -1,0 +1,48 @@
+# ============================================================
+# 原则：小文件进库（剧本/脚本/清单/提示词/字幕），大文件不进库。
+# 大文件的“指纹”由 pipeline/lock_assets.py 写进 assets.lock.json，那个文件进库。
+# ============================================================
+
+# ---------- ComfyUI 产出（体积大，只留 refs/ 里挑出来的那几张） ----------
+comfy_output/
+comfyui_output/
+*.safetensors
+*.ckpt
+*.pth
+
+# ---------- 关键帧：默认不进库 ----------
+# 想连关键帧一起管版本，把下面这行注释掉即可（12 张约 20-30MB，可接受）
+keyframes/*.png
+keyframes/*.jpg
+
+# ---------- 视频片段与成片 ----------
+clips/
+output/*.mp4
+renders/
+
+# ---------- 音频中间件 ----------
+audio/lines_raw/
+audio/lines/
+audio/mix/*.wav
+
+# ---------- 明确要进库的例外 ----------
+!refs/style/*.png
+!refs/characters/*.png
+!audio/mix/plan.json
+!audio/mix/mix.sh
+
+# ---------- Kdenlive 自动备份 ----------
+*.kdenlive~
+*.kdenlive.bak
+.kdenlive/
+
+# ---------- 系统与临时 ----------
+__pycache__/
+*.pyc
+.venv/
+venv/
+_archive/
+_trash/
+.DS_Store
+Thumbs.db
+desktop.ini

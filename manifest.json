@@ -1,0 +1,425 @@
+{
+  "episode": "demo_gaoshan_liushui",
+  "title": "高山流水",
+  "hardware": {
+    "machine": "华硕 a豆14 Air 2026 (M5451)",
+    "cpu": "AMD 锐龙 AI 9 H 465 (10C/20T)",
+    "gpu": "AMD Radeon 880M 核显 12CU —— 无独立显存，共享系统内存",
+    "ram": "32GB LPDDR5X-8533 (板载不可扩展)",
+    "npu": "XDNA 2, 50 TOPS",
+    "implication": "出图是唯一瓶颈；其余环节 CPU 胜任。出图参数见 硬件实况与出图方案.md",
+    "gen_tool_primary": "Amuse 3.x",
+    "gen_tool_backup": "ComfyUI + torch-directml"
+  },
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 25,
+    "aspect": "9:16",
+    "target_sec": 150,
+    "gen_size": [768, 1344],
+    "keyframe_size": [1296, 2304]
+  },
+  "style": {
+    "name": "水墨国风",
+    "anchor": "refs/style/style_anchor.png",
+    "prompt": "（S1 阶段把最终采用的正向提示词粘到这里）",
+    "negative": "（S1 阶段把负向提示词粘到这里）",
+    "confirmed": false
+  },
+  "characters": [
+    {
+      "name": "伯牙",
+      "role": "抚琴文士",
+      "ref": "refs/characters/bo_ya.png",
+      "seed": 1001,
+      "confirmed": false
+    },
+    {
+      "name": "子期",
+      "role": "担柴樵夫",
+      "ref": "refs/characters/zi_qi.png",
+      "seed": 1002,
+      "confirmed": false
+    }
+  ],
+  "voice_map": {
+    "default": {
+      "model": "zh_CN-huayan-medium.onnx",
+      "length_scale": 1.05,
+      "pitch": 0,
+      "atempo": 1.0
+    },
+    "旁白": {
+      "model": "zh_CN-huayan-medium.onnx",
+      "length_scale": 1.1,
+      "pitch": -1.5,
+      "atempo": 0.97
+    },
+    "子期": {
+      "model": "zh_CN-huayan-medium.onnx",
+      "length_scale": 1.0,
+      "pitch": -3.5,
+      "atempo": 1.02
+    },
+    "伯牙": {
+      "model": "zh_CN-huayan-medium.onnx",
+      "length_scale": 1.02,
+      "pitch": -5.5,
+      "atempo": 0.99
+    }
+  },
+  "segments": [
+    {
+      "id": "SEG-01",
+      "shots": [
+        1,
+        2
+      ],
+      "shot_detail": [
+        {
+          "id": 1,
+          "kind": "旁白",
+          "speaker": "旁白",
+          "text": "春秋，楚地。伯牙善鼓琴。",
+          "chars": 9,
+          "duration": 8.0
+        },
+        {
+          "id": 2,
+          "kind": "画面",
+          "speaker": null,
+          "text": "山雾漫过溪涧，一株老松横斜在水口。",
+          "chars": 0,
+          "duration": 7.0
+        }
+      ],
+      "duration": 15.0,
+      "shots_count": 2,
+      "speech_chars": 9,
+      "density": 0.6,
+      "speakers": [
+        "旁白"
+      ],
+      "content": "旁白:春秋，楚地。伯牙善鼓琴。 / 画面:山雾漫过溪涧，一株老松横斜在水口。",
+      "status": "planned",
+      "keyframe": null,
+      "keyframe_image_1": null,
+      "clip": null,
+      "audio_lines": []
+    },
+    {
+      "id": "SEG-02",
+      "shots": [
+        3,
+        4
+      ],
+      "shot_detail": [
+        {
+          "id": 3,
+          "kind": "画面",
+          "speaker": null,
+          "text": "青石上摊着一张七弦琴，露水未干。",
+          "chars": 0,
+          "duration": 6.0
+        },
+        {
+          "id": 4,
+          "kind": "旁白",
+          "speaker": "旁白",
+          "text": "他只在高山流水之间，寻一个能听懂的人。",
+          "chars": 17,
+          "duration": 9.0
+        }
+      ],
+      "duration": 15.0,
+      "shots_count": 2,
+      "speech_chars": 17,
+      "density": 1.13,
+      "speakers": [
+        "旁白"
+      ],
+      "content": "画面:青石上摊着一张七弦琴，露水未干。 / 旁白:他只在高山流水之间，寻一个能听懂的人",
+      "status": "planned",
+      "keyframe": null,
+      "keyframe_image_1": null,
+      "clip": null,
+      "audio_lines": []
+    },
+    {
+      "id": "SEG-03",
+      "shots": [
+        5,
+        6
+      ],
+      "shot_detail": [
+        {
+          "id": 5,
+          "kind": "台词",
+          "speaker": "子期",
+          "text": "巍巍乎若泰山。",
+          "chars": 6,
+          "duration": 7.0
+        },
+        {
+          "id": 6,
+          "kind": "画面",
+          "speaker": null,
+          "text": "琴弦振颤，草叶向两侧伏倒。",
+          "chars": 0,
+          "duration": 6.0
+        }
+      ],
+      "duration": 13.0,
+      "shots_count": 2,
+      "speech_chars": 6,
+      "density": 0.46,
+      "speakers": [
+        "子期"
+      ],
+      "content": "台词:巍巍乎若泰山。 / 画面:琴弦振颤，草叶向两侧伏倒。",
+      "status": "planned",
+      "keyframe": null,
+      "keyframe_image_1": null,
+      "clip": null,
+      "audio_lines": []
+    },
+    {
+      "id": "SEG-04",
+      "shots": [
+        7,
+        8
+      ],
+      "shot_detail": [
+        {
+          "id": 7,
+          "kind": "台词",
+          "speaker": "子期",
+          "text": "洋洋乎若江河。",
+          "chars": 6,
+          "duration": 8.0
+        },
+        {
+          "id": 8,
+          "kind": "画面",
+          "speaker": null,
+          "text": "江面反白，一叶舟子缓缓移出画外。",
+          "chars": 0,
+          "duration": 7.0
+        }
+      ],
+      "duration": 15.0,
+      "shots_count": 2,
+      "speech_chars": 6,
+      "density": 0.4,
+      "speakers": [
+        "子期"
+      ],
+      "content": "台词:洋洋乎若江河。 / 画面:江面反白，一叶舟子缓缓移出画外。",
+      "status": "planned",
+      "keyframe": null,
+      "keyframe_image_1": null,
+      "clip": null,
+      "audio_lines": []
+    },
+    {
+      "id": "SEG-05",
+      "shots": [
+        9,
+        10
+      ],
+      "shot_detail": [
+        {
+          "id": 9,
+          "kind": "台词",
+          "speaker": "伯牙",
+          "text": "善哉，子之听夫。",
+          "chars": 6,
+          "duration": 7.0
+        },
+        {
+          "id": 10,
+          "kind": "画面",
+          "speaker": null,
+          "text": "伯牙抬头，视线越过琴身，落在坡下的人影上。",
+          "chars": 0,
+          "duration": 8.0
+        }
+      ],
+      "duration": 15.0,
+      "shots_count": 2,
+      "speech_chars": 6,
+      "density": 0.4,
+      "speakers": [
+        "伯牙"
+      ],
+      "content": "台词:善哉，子之听夫。 / 画面:伯牙抬头，视线越过琴身，落在坡下的人",
+      "status": "planned",
+      "keyframe": null,
+      "keyframe_image_1": null,
+      "clip": null,
+      "audio_lines": []
+    },
+    {
+      "id": "SEG-06",
+      "shots": [
+        11
+      ],
+      "shot_detail": [
+        {
+          "id": 11,
+          "kind": "旁白",
+          "speaker": "旁白",
+          "text": "相见恨晚。二人约定，明年此时，此地再会。",
+          "chars": 16,
+          "duration": 9.0
+        }
+      ],
+      "duration": 9.0,
+      "shots_count": 1,
+      "speech_chars": 16,
+      "density": 1.78,
+      "speakers": [
+        "旁白"
+      ],
+      "content": "旁白:相见恨晚。二人约定，明年此时，此地再",
+      "status": "planned",
+      "keyframe": null,
+      "keyframe_image_1": null,
+      "clip": null,
+      "audio_lines": []
+    },
+    {
+      "id": "SEG-07",
+      "shots": [
+        12,
+        13
+      ],
+      "shot_detail": [
+        {
+          "id": 12,
+          "kind": "画面",
+          "speaker": null,
+          "text": "溪边一琴一茶，两只茶盏并排放着。",
+          "chars": 0,
+          "duration": 7.0
+        },
+        {
+          "id": 13,
+          "kind": "台词",
+          "speaker": "子期",
+          "text": "明年此时，此地再会。",
+          "chars": 8,
+          "duration": 8.0
+        }
+      ],
+      "duration": 15.0,
+      "shots_count": 2,
+      "speech_chars": 8,
+      "density": 0.53,
+      "speakers": [
+        "子期"
+      ],
+      "content": "画面:溪边一琴一茶，两只茶盏并排放着。 / 台词:明年此时，此地再会。",
+      "status": "planned",
+      "keyframe": null,
+      "keyframe_image_1": null,
+      "clip": null,
+      "audio_lines": []
+    },
+    {
+      "id": "SEG-08",
+      "shots": [
+        14
+      ],
+      "shot_detail": [
+        {
+          "id": 14,
+          "kind": "画面",
+          "speaker": null,
+          "text": "山道尽头，担柴的身影没入雾里。",
+          "chars": 0,
+          "duration": 8.0
+        }
+      ],
+      "duration": 8.0,
+      "shots_count": 1,
+      "speech_chars": 0,
+      "density": 0.0,
+      "speakers": [],
+      "content": "画面:山道尽头，担柴的身影没入雾里。",
+      "status": "planned",
+      "keyframe": null,
+      "keyframe_image_1": null,
+      "clip": null,
+      "audio_lines": []
+    },
+    {
+      "id": "SEG-09",
+      "shots": [
+        15
+      ],
+      "shot_detail": [
+        {
+          "id": 15,
+          "kind": "旁白",
+          "speaker": "旁白",
+          "text": "明年，江上只有一张琴。",
+          "chars": 9,
+          "duration": 9.0
+        }
+      ],
+      "duration": 9.0,
+      "shots_count": 1,
+      "speech_chars": 9,
+      "density": 1.0,
+      "speakers": [
+        "旁白"
+      ],
+      "content": "旁白:明年，江上只有一张琴。",
+      "status": "planned",
+      "keyframe": null,
+      "keyframe_image_1": null,
+      "clip": null,
+      "audio_lines": []
+    },
+    {
+      "id": "SEG-10",
+      "shots": [
+        16
+      ],
+      "shot_detail": [
+        {
+          "id": 16,
+          "kind": "画面",
+          "speaker": null,
+          "text": "水面上的琴影被风吹散，涟漪一圈一圈荡开。",
+          "chars": 0,
+          "duration": 10.0
+        }
+      ],
+      "duration": 10.0,
+      "shots_count": 1,
+      "speech_chars": 0,
+      "density": 0.0,
+      "speakers": [],
+      "content": "画面:水面上的琴影被风吹散，涟漪一圈一圈荡",
+      "status": "planned",
+      "keyframe": null,
+      "keyframe_image_1": null,
+      "clip": null,
+      "audio_lines": []
+    }
+  ],
+  "gates": {
+    "style_confirmed": false,
+    "pre_gen_passed": false,
+    "pre_deliver_passed": false
+  },
+  "updated_at": "2026-10-09T21:11:45",
+  "segment_rules": {
+    "max_sec": 15.0,
+    "max_shots": 3,
+    "max_density": 3.0
+  }
+}

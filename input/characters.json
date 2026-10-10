@@ -1,0 +1,22 @@
+{
+  "note": "角色卡。S2 阶段每建一个角色就在这里登记一条，ref 指向定妆图。description 会写进 ComfyUI 提示词，务必遵守：不含颜色词、不含极端外貌词。",
+  "characters": [
+    {
+      "name": "伯牙",
+      "role": "抚琴文士",
+      "description": "一名宽袖长袍的文士，束发蓄长须，怀抱一张七弦琴，身形清瘦",
+      "ref": "refs/characters/bo_ya.png",
+      "seed": 1001,
+      "confirmed": false,
+      "allowed_colors_note": "颜色只交给风格锚统一控制，角色卡里一个颜色词都不写"
+    },
+    {
+      "name": "子期",
+      "role": "担柴樵夫",
+      "description": "一名短褐打扮的樵夫，肩上横一根扁担，草鞋，身形结实",
+      "ref": "refs/characters/zi_qi.png",
+      "seed": 1002,
+      "confirmed": false
+    }
+  ]
+}
