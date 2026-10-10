@@ -17,8 +17,14 @@
     "fps": 25,
     "aspect": "9:16",
     "target_sec": 150,
-    "gen_size": [768, 1344],
-    "keyframe_size": [1296, 2304]
+    "gen_size": [
+      768,
+      1344
+    ],
+    "keyframe_size": [
+      1296,
+      2304
+    ]
   },
   "style": {
     "name": "水墨国风",
@@ -416,7 +422,7 @@
     "pre_gen_passed": false,
     "pre_deliver_passed": false
   },
-  "updated_at": "2026-10-09T21:11:45",
+  "updated_at": "2026-10-10T15:46:30",
   "segment_rules": {
     "max_sec": 15.0,
     "max_shots": 3,
