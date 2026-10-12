@@ -1,0 +1,31 @@
+{
+  "Id": "5zjci4qh",
+  "Version": 3,
+  "Source": "TextToImage",
+  "MediaType": "Image",
+  "Timestamp": "2026-10-12T21:00:08.9019364+08:00",
+  "LastAccess": "2026-10-12T21:00:08.9019367+08:00",
+  "Extension": "png",
+  "Width": 768,
+  "Height": 1344,
+  "Model": "StableDiffusionXL",
+  "Options": {
+    "Width": 768,
+    "Height": 1344,
+    "Seed": 2001,
+    "GuidanceScale": 6,
+    "Prompt": "a traditional Chinese ink wash painting of mountain mist drifting over a mountain stream,\r\nan old pine tree leaning across the water, layered pale mountains in the far distance,\r\nlarge areas of empty space, generous negative space, ink diffusion and wash,\r\nmonochrome ink with subtle colour accents, scattered perspective,\r\ncinematic vertical composition, soft natural light, clean and airy,\r\nhighly detailed, masterpiece, best quality",
+    "NegativePrompt": "photo, photorealistic, 3d render, plastic, saturated colors, neon,\r\nmodern elements, text, chinese characters, seal, signature, watermark,\r\npaper texture border, torn edges, frame, scroll border,\r\ncollage, comic panels, blurry, low quality, deformed, extra limbs,\r\nextra person, two people, crowd, multiple figures,\r\nprofile, side view, three-quarter view, back view, rear view,\r\nlooking away, turned away, eyes closed, obscured face,\r\nold, elderly, aged, beard, mustache, wrinkles, ugly, deformed face",
+    "Steps": 24,
+    "Strength": 1,
+    "ControlNetStrength": 0.7,
+    "SchedulerOptions": {
+      "Scheduler": "EulerAncestral"
+    },
+    "IsSource1Enabled": true,
+    "LatentUpscaleSteps": 4,
+    "LatentUpscaleStrength": 0.7,
+    "LatentUpscaleTileSize": 128,
+    "IsToolCallsEnabled": true
+  }
+}

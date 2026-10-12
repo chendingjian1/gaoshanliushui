@@ -124,11 +124,12 @@
         "旁白"
       ],
       "content": "旁白:古时，楚地。有个少年善鼓琴。 / 画面:山雾漫过溪涧，一株老松横斜在水口。",
-      "status": "planned",
-      "keyframe": null,
-      "keyframe_image_1": null,
+      "status": "keyframe_done",
+      "keyframe": "keyframes/SEG-01.png",
+      "keyframe_image_1": "refs/style/style_anchor.png",
       "clip": null,
-      "audio_lines": []
+      "audio_lines": [],
+      "keyframe_seed": 2001
     },
     {
       "id": "SEG-02",

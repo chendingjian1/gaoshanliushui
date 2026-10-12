@@ -37,9 +37,14 @@ highly detailed, masterpiece, best quality
 
 ## SEG-02 · 青石七弦琴（seed 2002）
 
+> ⚠️ **必须写死形状**：SDXL 会把 `guqin` 画成吉他或桌案。核心区分点——
+> **长条形平板 / 无腿 / 无音孔 / 无琴颈 / 无品**。
+
 ```text
-a traditional Chinese ink wash painting of a seven-stringed guqin resting on a flat grey rock,
-dew drops glistening on the strings, moss at the rock's base,
+a traditional Chinese ink wash painting of an ancient Chinese seven-stringed zither,
+a long flat rectangular lacquered board with rounded ends, no legs, no sound hole,
+no neck, no frets, seven strings running lengthwise along the dark surface,
+resting on a flat grey rock, dew drops on the strings, moss at the rock's base,
 close-up still life, large areas of empty space, generous negative space,
 ink diffusion and wash, monochrome ink with subtle colour accents,
 cinematic vertical composition, soft natural light, clean and airy,
@@ -48,9 +53,14 @@ highly detailed, masterpiece, best quality
 
 ## SEG-03 · 琴弦振颤（seed 2003）
 
+> 💡 **改用规避策略**：这张干脆不画整琴，只拍弦和漆面的特写，
+> 从根上避开"琴长什么样"的问题。
+
 ```text
-a traditional Chinese ink wash painting of vibrating guqin strings in extreme close-up,
+a traditional Chinese ink wash painting, extreme close-up of seven parallel strings
+on a dark lacquered wooden surface, fine vibration visible along the strings,
 grass blades bending outward to both sides as if pushed by sound waves,
+no instrument body visible, only strings and lacquer surface,
 large areas of empty space, generous negative space, ink diffusion and wash,
 monochrome ink with subtle colour accents,
 cinematic vertical composition, soft natural light, clean and airy,
@@ -75,7 +85,7 @@ a front-facing portrait of a handsome young scholar in his early twenties,
 youthful smooth face, no beard, refined striking features,
 head slightly raised, eyes looking toward the lower right,
 slender build, loose long robes with tied-up hair,
-seated behind a seven-stringed guqin on a rock,
+seated behind a long flat rectangular ancient Chinese seven-stringed zither on a rock,
 half body portrait, character centered, face clearly visible,
 
 traditional Chinese ink wash painting, shuimo style, sumi-e,
@@ -102,7 +112,7 @@ highly detailed, masterpiece, best quality
 ```text
 a front-facing portrait of a beautiful young girl in her mid-teens,
 delicate pretty face, braided hair, simple cloth dress, slender light build,
-sitting by a stream, a seven-stringed guqin and two tea cups side by side on a flat rock before her,
+sitting by a stream, a long flat rectangular ancient Chinese seven-stringed zither and two tea cups side by side on a flat rock before her,
 half body portrait, character centered, face clearly visible,
 
 traditional Chinese ink wash painting, shuimo style, sumi-e,
@@ -149,6 +159,9 @@ highly detailed, masterpiece, best quality
 
 ## 统一负向词（10 张通用）
 
+> ⚠️ 最后一行是**治古琴变形**的，2026-10-12 实测必须加：
+> 不加的话 SDXL 会把古琴画成吉他（有音孔有颈）或桌案（有四条腿）。
+
 ```text
 photo, photorealistic, 3d render, plastic, saturated colors, neon,
 modern elements, text, chinese characters, seal, signature, watermark,
@@ -157,7 +170,11 @@ collage, comic panels, blurry, low quality, deformed, extra limbs,
 extra person, two people, crowd, multiple figures,
 profile, side view, three-quarter view, back view, rear view,
 looking away, turned away, eyes closed, obscured face,
-old, elderly, aged, beard, mustache, wrinkles, ugly, deformed face
+old, elderly, aged, beard, mustache, wrinkles, ugly, deformed face,
+
+guitar, violin, cello, ukulele, electric guitar, modern musical instrument,
+sound hole, guitar neck, headstock, frets, tuning pegs,
+table, desk, furniture with legs, four legs, stool
 ```
 
 ---
