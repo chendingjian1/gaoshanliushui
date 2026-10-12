@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "input\\script.txt",
-    "parsed_at": "2026-10-10T15:46:19",
+    "parsed_at": "2026-10-12T20:11:43",
     "density_target": 3.0,
     "visual_sec_default": 6.0,
     "total_shots": 16,
@@ -13,13 +13,13 @@
       "id": 1,
       "kind": "旁白",
       "speaker": "旁白",
-      "text": "春秋，楚地。伯牙善鼓琴。",
-      "spoken_text": "春秋，楚地。伯牙善鼓琴。",
-      "chars": 9,
-      "chars_raw": 12,
+      "text": "古时，楚地。有个少年善鼓琴。",
+      "spoken_text": "古时，楚地。有个少年善鼓琴。",
+      "chars": 11,
+      "chars_raw": 14,
       "duration": 8.0,
       "duration_source": "explicit",
-      "source_line": 10
+      "source_line": 16
     },
     {
       "id": 2,
@@ -31,7 +31,7 @@
       "chars_raw": 0,
       "duration": 7.0,
       "duration_source": "explicit",
-      "source_line": 11
+      "source_line": 17
     },
     {
       "id": 3,
@@ -43,31 +43,31 @@
       "chars_raw": 0,
       "duration": 6.0,
       "duration_source": "explicit",
-      "source_line": 12
+      "source_line": 18
     },
     {
       "id": 4,
       "kind": "旁白",
       "speaker": "旁白",
-      "text": "他只在高山流水之间，寻一个能听懂的人。",
-      "spoken_text": "他只在高山流水之间，寻一个能听懂的人。",
-      "chars": 17,
-      "chars_raw": 19,
+      "text": "他在高山流水之间，等一个能听懂的人。",
+      "spoken_text": "他在高山流水之间，等一个能听懂的人。",
+      "chars": 16,
+      "chars_raw": 18,
       "duration": 9.0,
       "duration_source": "explicit",
-      "source_line": 13
+      "source_line": 19
     },
     {
       "id": 5,
       "kind": "台词",
-      "speaker": "子期",
-      "text": "巍巍乎若泰山。",
-      "spoken_text": "巍巍乎若泰山。",
+      "speaker": "桑晚",
+      "text": "这琴声里，有山。",
+      "spoken_text": "这琴声里，有山。",
       "chars": 6,
-      "chars_raw": 7,
+      "chars_raw": 8,
       "duration": 7.0,
       "duration_source": "explicit",
-      "source_line": 14
+      "source_line": 20
     },
     {
       "id": 6,
@@ -79,19 +79,19 @@
       "chars_raw": 0,
       "duration": 6.0,
       "duration_source": "explicit",
-      "source_line": 15
+      "source_line": 21
     },
     {
       "id": 7,
       "kind": "台词",
-      "speaker": "子期",
-      "text": "洋洋乎若江河。",
-      "spoken_text": "洋洋乎若江河。",
+      "speaker": "桑晚",
+      "text": "这琴声里，有水。",
+      "spoken_text": "这琴声里，有水。",
       "chars": 6,
-      "chars_raw": 7,
+      "chars_raw": 8,
       "duration": 8.0,
       "duration_source": "explicit",
-      "source_line": 16
+      "source_line": 22
     },
     {
       "id": 8,
@@ -103,43 +103,43 @@
       "chars_raw": 0,
       "duration": 7.0,
       "duration_source": "explicit",
-      "source_line": 17
+      "source_line": 23
     },
     {
       "id": 9,
       "kind": "台词",
-      "speaker": "伯牙",
-      "text": "善哉，子之听夫。",
-      "spoken_text": "善哉，子之听夫。",
-      "chars": 6,
-      "chars_raw": 8,
+      "speaker": "晏清",
+      "text": "你听见了。",
+      "spoken_text": "你听见了。",
+      "chars": 4,
+      "chars_raw": 5,
       "duration": 7.0,
       "duration_source": "explicit",
-      "source_line": 18
+      "source_line": 24
     },
     {
       "id": 10,
       "kind": "画面",
       "speaker": null,
-      "text": "伯牙抬头，视线越过琴身，落在坡下的人影上。",
+      "text": "少年抬头，视线越过琴身，落在坡下的人影上。",
       "spoken_text": "",
       "chars": 0,
       "chars_raw": 0,
       "duration": 8.0,
       "duration_source": "explicit",
-      "source_line": 19
+      "source_line": 25
     },
     {
       "id": 11,
       "kind": "旁白",
       "speaker": "旁白",
-      "text": "相见恨晚。二人约定，明年此时，此地再会。",
-      "spoken_text": "相见恨晚。二人约定，明年此时，此地再会。",
+      "text": "一见如故。二人约定，明年此时，此地再会。",
+      "spoken_text": "一见如故。二人约定，明年此时，此地再会。",
       "chars": 16,
       "chars_raw": 20,
       "duration": 9.0,
       "duration_source": "explicit",
-      "source_line": 20
+      "source_line": 26
     },
     {
       "id": 12,
@@ -151,31 +151,31 @@
       "chars_raw": 0,
       "duration": 7.0,
       "duration_source": "explicit",
-      "source_line": 21
+      "source_line": 27
     },
     {
       "id": 13,
       "kind": "台词",
-      "speaker": "子期",
+      "speaker": "桑晚",
       "text": "明年此时，此地再会。",
       "spoken_text": "明年此时，此地再会。",
       "chars": 8,
       "chars_raw": 10,
       "duration": 8.0,
       "duration_source": "explicit",
-      "source_line": 22
+      "source_line": 28
     },
     {
       "id": 14,
       "kind": "画面",
       "speaker": null,
-      "text": "山道尽头，担柴的身影没入雾里。",
+      "text": "山道尽头，采茶的身影没入雾里。",
       "spoken_text": "",
       "chars": 0,
       "chars_raw": 0,
       "duration": 8.0,
       "duration_source": "explicit",
-      "source_line": 23
+      "source_line": 29
     },
     {
       "id": 15,
@@ -187,7 +187,7 @@
       "chars_raw": 11,
       "duration": 9.0,
       "duration_source": "explicit",
-      "source_line": 24
+      "source_line": 30
     },
     {
       "id": 16,
@@ -199,7 +199,7 @@
       "chars_raw": 0,
       "duration": 10.0,
       "duration_source": "explicit",
-      "source_line": 25
+      "source_line": 31
     }
   ]
 }

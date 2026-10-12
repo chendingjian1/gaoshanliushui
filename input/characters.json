@@ -2,19 +2,23 @@
   "note": "角色卡。S2 阶段每建一个角色就在这里登记一条，ref 指向定妆图。description 会写进 ComfyUI 提示词，务必遵守：不含颜色词、不含极端外貌词。",
   "characters": [
     {
-      "name": "伯牙",
-      "role": "抚琴文士",
-      "description": "一名宽袖长袍的文士，束发蓄长须，怀抱一张七弦琴，身形清瘦",
-      "ref": "refs/characters/bo_ya.png",
+      "name": "晏清",
+      "role": "抚琴少年",
+      "age": "弱冠（约二十）",
+      "description": "一名弱冠少年琴师，面容清俊无须，宽袖长袍束发，身形清瘦，善抚七弦琴",
+      "en_description": "a handsome young scholar in his early twenties, youthful smooth face, no beard, loose long robes with tied-up hair, slender build, playing a seven-stringed guqin",
+      "ref": "refs/characters/yan_qing.png",
       "seed": 1001,
       "confirmed": false,
       "allowed_colors_note": "颜色只交给风格锚统一控制，角色卡里一个颜色词都不写"
     },
     {
-      "name": "子期",
-      "role": "担柴樵夫",
-      "description": "一名短褐打扮的樵夫，肩上横一根扁担，草鞋，身形结实",
-      "ref": "refs/characters/zi_qi.png",
+      "name": "桑晚",
+      "role": "采茶少女",
+      "age": "二八年华（约十六七）",
+      "description": "一名采茶少女，面容清秀，布裙，发辫，身形轻盈，背一只竹编茶篓",
+      "en_description": "a young girl in her mid-teens, delicate pretty face with braided hair, simple cloth dress, slender light build, carrying a bamboo tea basket on her back",
+      "ref": "refs/characters/sang_wan.png",
       "seed": 1002,
       "confirmed": false
     }
