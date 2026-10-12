@@ -37,21 +37,38 @@ highly detailed, masterpiece, best quality
 
 ## SEG-02 · 青石七弦琴（seed 2002）
 
-> ⚠️ **教训（2026-10-12 实测）**：**正向提示词里不要写 `no X` 否定句**，
-> SD 系对正向否定的遵循极差，甚至会把主体概念搅散（实测导致琴直接消失、只剩山水）。
-> 否定一律放 Negative Prompt。
+> ⚠️ **两条实测教训（2026-10-12）**：
+> 1. **正向提示词里不要写 `no X` 否定句** —— SD 系对正向否定遵循极差，
+>    实测导致琴直接消失、只剩山水。否定一律放 Negative Prompt。
+> 2. **`traditional Chinese ink wash painting` 不能打头** —— SDXL 的「水墨」概念
+>    几乎绑定山水风景，一看到就往山里画。静物要改用 `a still life` 打头。
+> 3. **负向里别写 `table, desk, furniture with legs`** —— 会误伤「琴搁在石台上」的支撑面。
 >
-> 正确做法：正向只写**正面描述 + 明确主体 + 构图占位**。
+> 正确做法：正向写**正面描述 + 明确主体 + 构图占位**；禁风景走**负向**。
 
 ```text
-a traditional Chinese ink wash painting, an ancient Chinese seven-stringed zither as the main subject,
-a long flat rectangular lacquered board with rounded ends lying on a flat grey rock,
-seven strings running lengthwise along the dark surface, dew drops on the strings,
-moss and small grass at the rock's base, the zither fills the lower half of the frame,
-close-up still life, large areas of empty space, generous negative space,
-ink diffusion and wash, monochrome ink with subtle colour accents,
-cinematic vertical composition, soft natural light, clean and airy,
-highly detailed, masterpiece, best quality
+a still life of an ancient Chinese seven-stringed zither, ink wash painting style,
+a long flat rectangular lacquered board with rounded ends,
+seven strings running lengthwise along the dark surface,
+the zither occupies the center of the frame, resting on a flat grey rock,
+dew drops on the strings, moss at the rock's base,
+plain empty background, monochrome ink with subtle colour accents,
+soft natural light, clean and airy, highly detailed, masterpiece, best quality
+```
+
+**SEG-02 专用负向**（在通用负向基础上，禁风景、去掉误伤的桌案词）：
+
+```text
+photo, photorealistic, 3d render, plastic, saturated colors, neon,
+modern elements, text, chinese characters, seal, signature, watermark,
+paper texture border, torn edges, frame, scroll border,
+collage, comic panels, blurry, low quality, deformed, extra limbs,
+extra person, two people, crowd, multiple figures,
+
+mountain, mountain range, landscape, scenery, river, waterfall, forest, trees, valley,
+
+guitar, violin, cello, ukulele, electric guitar, modern musical instrument,
+sound hole, guitar neck, headstock, frets, tuning pegs
 ```
 
 ## SEG-03 · 琴弦振颤（seed 2003）
