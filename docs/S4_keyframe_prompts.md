@@ -37,14 +37,17 @@ highly detailed, masterpiece, best quality
 
 ## SEG-02 · 青石七弦琴（seed 2002）
 
-> ⚠️ **必须写死形状**：SDXL 会把 `guqin` 画成吉他或桌案。核心区分点——
-> **长条形平板 / 无腿 / 无音孔 / 无琴颈 / 无品**。
+> ⚠️ **教训（2026-10-12 实测）**：**正向提示词里不要写 `no X` 否定句**，
+> SD 系对正向否定的遵循极差，甚至会把主体概念搅散（实测导致琴直接消失、只剩山水）。
+> 否定一律放 Negative Prompt。
+>
+> 正确做法：正向只写**正面描述 + 明确主体 + 构图占位**。
 
 ```text
-a traditional Chinese ink wash painting of an ancient Chinese seven-stringed zither,
-a long flat rectangular lacquered board with rounded ends, no legs, no sound hole,
-no neck, no frets, seven strings running lengthwise along the dark surface,
-resting on a flat grey rock, dew drops on the strings, moss at the rock's base,
+a traditional Chinese ink wash painting, an ancient Chinese seven-stringed zither as the main subject,
+a long flat rectangular lacquered board with rounded ends lying on a flat grey rock,
+seven strings running lengthwise along the dark surface, dew drops on the strings,
+moss and small grass at the rock's base, the zither fills the lower half of the frame,
 close-up still life, large areas of empty space, generous negative space,
 ink diffusion and wash, monochrome ink with subtle colour accents,
 cinematic vertical composition, soft natural light, clean and airy,
@@ -60,7 +63,7 @@ highly detailed, masterpiece, best quality
 a traditional Chinese ink wash painting, extreme close-up of seven parallel strings
 on a dark lacquered wooden surface, fine vibration visible along the strings,
 grass blades bending outward to both sides as if pushed by sound waves,
-no instrument body visible, only strings and lacquer surface,
+only strings and lacquer surface fill the frame,
 large areas of empty space, generous negative space, ink diffusion and wash,
 monochrome ink with subtle colour accents,
 cinematic vertical composition, soft natural light, clean and airy,
@@ -82,7 +85,7 @@ highly detailed, masterpiece, best quality
 
 ```text
 a front-facing portrait of a handsome young scholar in his early twenties,
-youthful smooth face, no beard, refined striking features,
+youthful smooth face, refined striking features,
 head slightly raised, eyes looking toward the lower right,
 slender build, loose long robes with tied-up hair,
 seated behind a long flat rectangular ancient Chinese seven-stringed zither on a rock,
@@ -136,8 +139,8 @@ highly detailed, masterpiece, best quality
 ## SEG-09 · 江上独琴（seed 2009）
 
 ```text
-a traditional Chinese ink wash painting of a lone seven-stringed guqin on an empty riverbank,
-no person in sight, wide empty river stretching to the horizon,
+a traditional Chinese ink wash painting of a lone seven-stringed zither on an empty riverbank,
+an empty wide river stretching to the horizon, deserted landscape, quiet solitude,
 large areas of empty space, generous negative space, ink diffusion and wash,
 monochrome ink with subtle colour accents, quiet lonely atmosphere,
 cinematic vertical composition, soft natural light, clean and airy,
