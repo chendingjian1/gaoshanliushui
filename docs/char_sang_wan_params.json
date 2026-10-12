@@ -1,0 +1,31 @@
+{
+  "Id": "gl0ztg04",
+  "Version": 3,
+  "Source": "TextToImage",
+  "MediaType": "Image",
+  "Timestamp": "2026-10-12T20:42:49.0314855+08:00",
+  "LastAccess": "2026-10-12T20:42:49.0314858+08:00",
+  "Extension": "png",
+  "Width": 768,
+  "Height": 1344,
+  "Model": "StableDiffusionXL",
+  "Options": {
+    "Width": 768,
+    "Height": 1344,
+    "Seed": 1001,
+    "GuidanceScale": 6,
+    "Prompt": "a front-facing portrait of a beautiful young girl in her mid-teens,\ndelicate pretty face, refined graceful features,\nlooking straight ahead into the camera, eyes clearly visible, symmetrical face,\ncentered composition, both eyes visible, face fully visible,\n\nbraided hair, simple cloth dress, slender light build,\nbamboo tea basket on her back,\nclose-up portrait, head and shoulders,\n\ntraditional Chinese ink wash painting, shuimo style, sumi-e,\nlarge areas of empty space, generous negative space,\nink diffusion and wash, monochrome ink with subtle colour accents,\ncinematic vertical composition, soft natural light, clean and airy,\nhighly detailed, masterpiece, best quality\n",
+    "NegativePrompt": "photo, photorealistic, 3d render, plastic, saturated colors, neon,\nmodern elements, text, chinese characters, seal, signature, watermark,\npaper texture border, torn edges, frame, scroll border,\ncollage, comic panels, blurry, low quality, deformed, extra limbs,\nextra person, two people, crowd, multiple figures,\n\nprofile, side view, three-quarter view, back view, rear view,\nlooking away, turned away, eyes closed, obscured face,\n\nold, elderly, aged, beard, mustache, wrinkles, ugly, deformed face\n",
+    "Steps": 24,
+    "Strength": 1,
+    "ControlNetStrength": 0.7,
+    "SchedulerOptions": {
+      "Scheduler": "EulerAncestral"
+    },
+    "IsSource1Enabled": true,
+    "LatentUpscaleSteps": 4,
+    "LatentUpscaleStrength": 0.7,
+    "LatentUpscaleTileSize": 128,
+    "IsToolCallsEnabled": true
+  }
+}

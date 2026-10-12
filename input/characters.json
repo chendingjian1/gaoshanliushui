@@ -9,7 +9,7 @@
       "en_description": "a handsome young scholar in his early twenties, youthful smooth face, no beard, loose long robes with tied-up hair, slender build, playing a seven-stringed guqin",
       "ref": "refs/characters/yan_qing.png",
       "seed": 1001,
-      "confirmed": false,
+      "confirmed": true,
       "allowed_colors_note": "颜色只交给风格锚统一控制，角色卡里一个颜色词都不写"
     },
     {
@@ -19,8 +19,9 @@
       "description": "一名采茶少女，面容清秀，布裙，发辫，身形轻盈，背一只竹编茶篓",
       "en_description": "a young girl in her mid-teens, delicate pretty face with braided hair, simple cloth dress, slender light build, carrying a bamboo tea basket on her back",
       "ref": "refs/characters/sang_wan.png",
-      "seed": 1002,
-      "confirmed": false
+      "seed": 1001,
+      "confirmed": true,
+      "note": "实际生成 seed 与晏清同为 1001（提示词不同结果不同）；原定 1002 已按实况更正"
     }
   ]
 }

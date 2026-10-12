@@ -46,14 +46,23 @@
       "role": "抚琴少年",
       "ref": "refs/characters/yan_qing.png",
       "seed": 1001,
-      "confirmed": false
+      "steps": 24,
+      "guidance": 6,
+      "scheduler": "EulerAncestral",
+      "confirmed": true,
+      "params_archive": "docs/char_yan_qing_params.json"
     },
     {
       "name": "桑晚",
       "role": "采茶少女",
       "ref": "refs/characters/sang_wan.png",
-      "seed": 1002,
-      "confirmed": false
+      "seed": 1001,
+      "steps": 24,
+      "guidance": 6,
+      "scheduler": "EulerAncestral",
+      "confirmed": true,
+      "params_archive": "docs/char_sang_wan_params.json",
+      "note": "实际生成 seed 与晏清同为 1001（提示词不同结果不同）；manifest 原定 1002 已按实况更正"
     }
   ],
   "voice_map": {

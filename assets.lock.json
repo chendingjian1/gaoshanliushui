@@ -1,9 +1,17 @@
 {
-  "generated_at": "2026-10-12T19:46:56",
+  "generated_at": "2026-10-12T20:47:15",
   "note": "大文件不进 Git；本文件进 Git，用于追溯每一版产物的指纹。",
-  "count": 1,
-  "total_bytes": 4614061,
+  "count": 3,
+  "total_bytes": 12531154,
   "files": {
+    "refs/characters/sang_wan.png": {
+      "sha256": "6acbe5a0fa03376d36c866b3c7d194c9bf4ade44dca65f26e12da69c4e185c8f",
+      "bytes": 4001678
+    },
+    "refs/characters/yan_qing.png": {
+      "sha256": "0e3953bbf2e8fd2d4ee6f2faf77231828d051ac105ae70bbee500ed227d52744",
+      "bytes": 3915415
+    },
     "refs/style/style_anchor.png": {
       "sha256": "5abde76b8f06d8dcdc78be895ffe0240241e7224922e83681110e2bae8bf3ef9",
       "bytes": 4614061
