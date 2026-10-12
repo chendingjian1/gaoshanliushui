@@ -1,0 +1,12 @@
+{
+  "generated_at": "2026-10-12T19:46:56",
+  "note": "大文件不进 Git；本文件进 Git，用于追溯每一版产物的指纹。",
+  "count": 1,
+  "total_bytes": 4614061,
+  "files": {
+    "refs/style/style_anchor.png": {
+      "sha256": "5abde76b8f06d8dcdc78be895ffe0240241e7224922e83681110e2bae8bf3ef9",
+      "bytes": 4614061
+    }
+  }
+}

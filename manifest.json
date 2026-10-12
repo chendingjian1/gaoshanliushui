@@ -29,9 +29,16 @@
   "style": {
     "name": "水墨国风",
     "anchor": "refs/style/style_anchor.png",
-    "prompt": "（S1 阶段把最终采用的正向提示词粘到这里）",
-    "negative": "（S1 阶段把负向提示词粘到这里）",
-    "confirmed": false
+    "seed": 8850,
+    "model": "SDXL_Base_CPP (StableDiffusionCpp)",
+    "gen_size": "768x1344",
+    "steps": 24,
+    "guidance": 6,
+    "scheduler": "EulerAncestral",
+    "prompt": "traditional Chinese ink wash painting, shuimo style, sumi-e,\nlarge areas of empty space, generous negative space,\nink diffusion and wash, monochrome ink with subtle colour accents,\ndistant layered mountains rendered in pale ink, mid-ground pine and rock,\nscattered perspective, cinematic vertical composition,\nsoft natural light, clean and airy, highly detailed,\nmasterpiece, best quality",
+    "negative": "photo, photorealistic, 3d render, plastic, saturated colors, neon,\nmodern elements, face close-up, text, chinese characters, seal, signature,\nwatermark, paper texture border, torn edges, frame, scroll border,\ncollage, comic panels, blurry, low quality, deformed, extra limbs",
+    "confirmed": true,
+    "params_archive": "docs/style_anchor_params.json"
   },
   "characters": [
     {
@@ -418,11 +425,11 @@
     }
   ],
   "gates": {
-    "style_confirmed": false,
+    "style_confirmed": true,
     "pre_gen_passed": false,
     "pre_deliver_passed": false
   },
-  "updated_at": "2026-10-10T15:46:30",
+  "updated_at": "2026-10-12T19:46:30",
   "segment_rules": {
     "max_sec": 15.0,
     "max_shots": 3,
